@@ -9,7 +9,7 @@
 *.swp
 *.swo
 .clang-format
-./Makefile
+/Makefile
 a.out
 test
 
