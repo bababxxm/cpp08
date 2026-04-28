@@ -6,7 +6,7 @@
 /*   By: sklaokli <sklaokli@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/04/23 16:06:59 by sklaokli          #+#    #+#             */
-/*   Updated: 2026/04/28 01:51:48 by sklaokli         ###   ########.fr       */
+/*   Updated: 2026/04/28 16:59:53 by sklaokli         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,7 +15,6 @@
 #include <vector>
 #include "Span.hpp"
 
-// Formatting Macros
 #define B_CYAN "\033[1;36m"
 #define B_YELLOW "\033[1;33m"
 #define B_GREEN "\033[1;32m"
